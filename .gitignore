@@ -1,0 +1,5 @@
+instance/
+*.db
+requirements.txt
+.venv/
+__pycache__/
