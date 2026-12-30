@@ -4,8 +4,9 @@ from flask import jsonify
 
 class ApiResponse:
 
-    def __init__(self,message):
+    def __init__(self,message,payload = None):
         self.message = message
+        self.payload = payload
     
 class ApiError(Exception):  
 
@@ -38,5 +39,13 @@ if __name__ == "__main__":
         if not each:
             not_lists.append(each)
 
-    print(True if len(data) == len(not_lists) else False)
+    a = True
+    b = True
+    c = True
+
+    if a and b and c:
+        print("Yes all")
+
+    else:
+        print("Not all")
     
